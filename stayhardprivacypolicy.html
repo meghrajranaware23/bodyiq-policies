@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – Stay Hard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #00e676;
+      --dark: #0a0f0d;
+      --card: #111a14;
+      --border: #1e2e22;
+      --text: #c8d8cc;
+      --muted: #6b8070;
+    }
+
+    body {
+      background: var(--dark);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 2rem 2rem;
+      display: flex;
+      align-items: flex-end;
+      gap: 1.2rem;
+    }
+
+    .logo-mark {
+      width: 48px;
+      height: 48px;
+      background: var(--green);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .logo-mark svg { width: 26px; height: 26px; }
+
+    .header-text h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      color: #fff;
+      letter-spacing: 2px;
+      line-height: 1;
+    }
+
+    .header-text p {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 4px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--border);
+      color: var(--green);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 6px;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+    }
+
+    .intro {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--green);
+      border-radius: 10px;
+      padding: 1.4rem 1.6rem;
+      margin-bottom: 2.5rem;
+      font-size: 0.95rem;
+    }
+
+    .intro strong, strong.w { color: #fff; font-weight: 500; }
+
+    section { margin-bottom: 2.8rem; }
+
+    h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.35rem;
+      letter-spacing: 1.5px;
+      color: #fff;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    h2::before {
+      content: '';
+      display: block;
+      width: 6px;
+      height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 0.85rem; font-size: 0.95rem; }
+    p:last-child { margin-bottom: 0; }
+
+    a { color: var(--green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .highlight-card {
+      background: #001a0a;
+      border: 1px solid var(--green);
+      border-radius: 10px;
+      padding: 1.5rem 1.6rem;
+      margin-top: 0.5rem;
+    }
+
+    .data-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      margin: 0.6rem 0 0.8rem;
+    }
+
+    .data-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      font-size: 0.93rem;
+    }
+
+    .data-list li::before {
+      content: '';
+      display: block;
+      width: 6px;
+      height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 0.55rem;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    .info-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem 1.2rem;
+    }
+
+    .info-card .info-label {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 1.5px;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .info-card p { font-size: 0.88rem; margin: 0; }
+
+    .contact-box {
+      background: #001a0a;
+      border: 1px solid var(--green);
+      border-radius: 10px;
+      padding: 1.6rem;
+      text-align: center;
+    }
+
+    .contact-box strong {
+      display: block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 2px;
+      color: var(--green);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-box a { font-weight: 500; font-size: 1rem; }
+    .contact-box p { font-size: 0.9rem; margin-top: 0.4rem; }
+
+    .divider { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+    footer {
+      text-align: center;
+      border-top: 1px solid var(--border);
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--green); }
+
+    @media (max-width: 500px) {
+      header { padding: 1.5rem 1.2rem 1.2rem; }
+      main { padding: 2rem 1.2rem 4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-mark">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#0a0f0d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6.5 6.5v11M17.5 6.5v11M3 9.5v5M21 9.5v5M6.5 12h11"/>
+    </svg>
+  </div>
+  <div class="header-text">
+    <div class="badge">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p>Stay Hard – Daily Fitness Tasks App &nbsp;·&nbsp; Last updated: 14 December 2026</p>
+  </div>
+</header>
+
+<main>
+
+  <div class="intro">
+    This Privacy Policy explains how <strong>Stay Hard</strong> ("we", "our", or "us") handles your information when you use our mobile application. By using the app, you agree to the practices described below.
+  </div>
+
+  <section>
+    <h2>At a Glance</h2>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-label">Personal Data Collected</div>
+        <p>No name, email, or account is required to use the app.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-label">Data Storage</div>
+        <p>Your daily tasks, completions, and progress are stored locally on your device.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-label">Data Sales</div>
+        <p>We do not sell your personal data to any third party.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-label">Health Data</div>
+        <p>We do not access Apple Health, Google Fit, or any health sensors.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Information We Collect</h2>
+
+    <p><strong class="w">Information you provide</strong></p>
+    <p>Stay Hard does not require you to create an account or provide personal details. You receive daily fitness tasks and mark them as complete. This activity data (such as tasks completed, streaks, and preferences) stays on your device.</p>
+
+    <p><strong class="w">Automatically collected information</strong></p>
+    <p>Third-party services we use for analytics, subscriptions, or advertising may automatically collect:</p>
+    <ul class="data-list">
+      <li>Device identifiers, including advertising IDs (IDFA on iOS or GAID on Android)</li>
+      <li>App interaction data (screens viewed, features used, session duration)</li>
+      <li>Device type, operating system version, and general locale</li>
+      <li>Crash and performance data</li>
+    </ul>
+    <p>This information does not identify you by name, and we do not link it to any personal account.</p>
+  </section>
+
+  <section>
+    <h2>Analytics &amp; Advertising</h2>
+    <div class="highlight-card">
+      <p>We may use third-party services (for example, analytics providers, subscription platforms, or ad networks) to understand how the app is used and to measure the performance of our marketing. These services may collect device identifiers and in-app interaction data.</p>
+      <p>We do <strong class="w">not</strong> sell your personal data to advertisers or any other third party.</p>
+      <p><strong class="w">Opting out:</strong> You can limit ad tracking or reset your advertising ID in your device settings:</p>
+      <ul class="data-list">
+        <li><strong class="w">iOS:</strong> Settings → Privacy &amp; Security → Tracking → disable "Allow Apps to Request to Track"</li>
+        <li><strong class="w">Android:</strong> Settings → Privacy → Ads → opt out of ads personalisation or reset your advertising ID</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>How We Use Information</h2>
+    <ul class="data-list">
+      <li>To deliver and improve your daily task experience</li>
+      <li>To understand app usage, fix bugs, and improve performance</li>
+      <li>To measure the effectiveness of our marketing</li>
+      <li>To manage subscriptions or purchases, if applicable</li>
+    </ul>
+    <p>We do not build personal profiles or combine this data with personally identifiable information.</p>
+  </section>
+
+  <section>
+    <h2>Local Data Storage</h2>
+    <p>Your task history, streaks, and settings are stored only on your device and are never sent to our servers. If you uninstall the app or clear its data, this information is permanently deleted and we cannot recover it.</p>
+  </section>
+
+  <section>
+    <h2>Notifications &amp; Permissions</h2>
+    <p>If you choose to enable reminders, the app may ask for permission to send push notifications. You can turn them off at any time in your device settings. The app does not require access to your camera, microphone, contacts, or location.</p>
+  </section>
+
+  <section>
+    <h2>Health Disclaimer</h2>
+    <p>Stay Hard provides general fitness information and is not a substitute for professional medical advice. Consult a doctor before starting any new exercise program, especially if you have a medical condition. Stop exercising and seek medical help if you feel pain, dizziness, or discomfort.</p>
+  </section>
+
+  <hr class="divider"/>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>Stay Hard does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your country). If you believe a child has provided us with personal information, contact us at <a href="mailto:profilesleetcode@gmail.com">profilesleetcode@gmail.com</a> and we will take prompt action.</p>
+  </section>
+
+  <section>
+    <h2>Third-Party Services &amp; Links</h2>
+    <p>The app may use or link to third-party services. This policy applies only to Stay Hard; we are not responsible for the privacy practices of third parties, and we encourage you to review their policies. Services we currently use:</p>
+    <ul class="data-list">
+      <li><strong class="w">[Service Name]</strong> — [purpose, e.g. analytics / subscriptions / ad measurement]</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Data Retention</h2>
+    <p>Data stored on your device is kept until you uninstall the app or clear its data. Aggregated, non-identifiable data held by third-party services follows their own retention policies. We do not store this data on our own servers.</p>
+  </section>
+
+  <section>
+    <h2>Your Rights</h2>
+    <p>Depending on your location, you may have the right to access, correct, or delete personal data held about you. Since we do not store personal data on our own servers, there is generally nothing for us to provide or delete. For data held by third-party services, please contact them directly.</p>
+  </section>
+
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>We may update this policy from time to time. When we do, we will update the "Last updated" date at the top of this page. Continued use of the app after changes means you accept the updated policy.</p>
+  </section>
+
+  <section>
+    <h2>Contact Us</h2>
+    <p>If you have any questions or requests about this Privacy Policy, get in touch:</p>
+    <div class="contact-box" style="margin-top:1rem;">
+      <strong>Privacy Enquiries</strong>
+      <a href="mailto:profilesleetcode@gmail.com">profilesleetcode@gmail.com</a>
+      <p>We aim to respond within 5 business days.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Stay Hard. All rights reserved.
+</footer>
+
+</body>
+</html>
